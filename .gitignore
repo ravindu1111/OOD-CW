@@ -1,0 +1,9 @@
+/out/
+*.class
+.idea/
+*.iml
+/data/runtime/
+/data/initial-*/
+/data/reports/
+/target/
+/docs/
