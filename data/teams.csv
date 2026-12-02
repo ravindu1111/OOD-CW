@@ -1,0 +1,4 @@
+teamId,members,categories,skills,equipment,zone,status,capacity
+T01,Alex|Sam,Bird,Handling|Extraction|Climbing,Carrier|ClimbingKit,East,Assigned,2
+T02,Kim,Bird|Mammal,Handling|FirstAid,Carrier,West,Available,1
+T03,Lee,Reptile|Bird,Handling|Extraction|Climbing,Carrier|ClimbingKit,East,Unavailable,1

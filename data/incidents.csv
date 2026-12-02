@@ -1,0 +1,5 @@
+id,type,condition,location,zone,count,danger,risk,equipment,contact,score,priority,status,teamId
+1,Bird,Displaced,"Park, east gate",East,1,No,Low,Carrier,one@example.invalid,0,Low,Pending Assignment,
+2,Bird,Trapped,Library roof,East,1,Yes,Medium,ClimbingKit,two@example.invalid,12,Critical,Pending Assignment,
+3,Bird,Displaced,Garden,East,2,No,Low,None,three@example.invalid,1,Low,Assigned,T01
+4,Mammal,Injured,Station,West,1,No,Medium,Carrier,four@example.invalid,5,Medium,Completed,T02
